@@ -1,5 +1,5 @@
 # 💫 About Me:
-🧑‍💻 I'm Ethical Hacker <br>🏏 I'm Website Developer <br>📢 I'm Social Media Influencer <br>🏆 I Achieve 5.8k+ YouTube Family <br>🏅 I Achieve 25k+ Instagram Family <br><br> <br>
+🧑‍💻 I'm Ethical Hacker <br>🏏 I'm Website Developer <br>📢 I'm Social Media Influencer <br>🏆 I Achieve 5.8k+ YouTube Family <br>🏅 I Achieve 20k+ Instagram Family <br><br> <br>
 
 
 ## 🌐 Socials:
